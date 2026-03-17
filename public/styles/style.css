@@ -1,0 +1,243 @@
+/* Adicionar aqui toda a estilização criada para sua aplicação. */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+ 
+/* ── Variables ── */
+:root {
+  --teal:   #00bcd4;
+  --pink:   #e91e8c;
+  --dark-pink:   #e43175;
+  --light-pink:   #e971b3;
+  --dark:   #0a0a0a;
+  --gray-bg:#e6e3e3;
+  --white:  #ffffff;
+  --orange: #fccc8dea;
+  --light-orange: #eccd6fea;
+  --dark-orange: #f5d36cfa;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #000;
+    color: var(--white);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.container{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+.header {
+    background: var(--dark);
+    border-bottom: 1px solid #0a0a0a;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    border-bottom: 2px solid var(--teal);
+}
+.header .container {
+    display: flex;
+    align-items: center;
+
+    justify-content: space-between;
+    padding-top: 12px;
+    padding-bottom: 12px;
+
+}
+.titulo {
+    font-size: 24px;
+    color: var(--teal);
+    font-weight: 700;
+}
+.navbar {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.navbar li a {
+    color: var(--orange);
+    font-size: 14px;
+    text-decoration: none;
+}
+.navbar li a:hover {
+    color: var(--light-orange);
+    font-size: 14px;
+}
+.navbar li.agora a {
+    color: var(--dark-orange);
+    font-weight: 600;
+}
+.navbar li:not(:has(a)) {
+    color: var(--orange);
+}
+.banner {
+    height: 420px;
+    background-image: url(../assets/imgs/bg-jelly-fish-para-home.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+.banner .container {
+    position: absolute;
+    z-index: 1;
+    text-align: left;
+    padding-right: 200px;
+}
+.banner p {
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1.4;
+    max-width: 200px;
+}
+.banner span {
+    color: var(--white);
+    font-weight: 600;
+}
+.social {
+  background: var(--gray-bg);
+  padding: 60px 0;
+  flex: 1;
+}
+.social .container {
+    color: var(--dark);
+}
+.boxes {
+    display: flex;
+    justify-content: space-evenly;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+.box {
+    text-align: center;
+    max-width: 220px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.box img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+.box:nth-child(1) img {
+    content: url('../assets/imgs/planet-earth_color.png');
+}
+.box:nth-child(2) img {
+    content: url('../assets/imgs/lightbulb_color.png');
+}
+.box:nth-child(3) img {
+    content: url('../assets/imgs/growth_color.png');
+}
+.box h4 {
+    color: var(--pink);
+    font-weight: 800;
+}
+.box p {
+    font-size: 13px;
+    line-height: 1.6;
+    max-height: 61px;
+    max-width: 62%;
+    overflow: hidden;
+}
+.login {
+    background-image: url('../assets/imgs/bg-jelly-fish-para_outras_pags.png');
+    background-size: cover;
+    background-position: center;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding: 20px 0;
+}
+.login .container {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+}
+.card {
+    background: var(--gray-bg);
+    border-radius: 12px;
+    padding: 36px 50px;
+    width: 560px;
+    color: var(--dark);
+}
+.card-login    { max-width: 860px; }
+.card-cadastro { max-width: 860px; }
+.card h2 {
+    text-align: center;
+    font-size: 22px;
+    margin-bottom: 24px;
+    color: var(--light-pink);
+}
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.campo span {
+    font-size: 14px;
+    color: var(--light-pink);
+}
+.campo input {
+    padding: 10px 14px;
+    border: 1px solid var(--teal);
+    border-radius: 8px;
+    text-align: center;
+    outline: none;
+}
+.botao {
+    display: block;
+    width: fit-content;
+    margin: 8px auto 0;
+    padding: 10px 34px;
+    background: var(--dark-pink);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+}
+.botao:hover  { opacity: 0.88; }
+.botao:active { transform: scale(0.97); }
+.footer {
+    background: var(--teal);
+    padding: 16px 0;
+    margin-top: auto; 
+}
+
+.footer .container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer h4 {
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--white);
+}
+
+.version {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.6);
+}
